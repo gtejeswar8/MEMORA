@@ -39,9 +39,9 @@ Standard vehicle dashcams are programmed to auto-clear microSD storage on strict
 
 | Model | MAE (CRF units) | PSNR (dB) | SSIM | Avg Bitrate |
 |:---|:---|:---|:---|:---|
-| Static CRF (Baseline) | — | 31.2 | 0.84 | 450 kbps |
-| MLP (3-layer, 64 units) | 3.1 | 33.8 | 0.88 | 420 kbps |
-| **ReluKAN (Ours)** | **1.7** | **35.4** | **0.91** | **390 kbps** |
+| Static CRF (Baseline) | 2.4 | 39.1 | 0.95 | 1050 kbps |
+| MLP (3-layer, 64 units) | 1.1 | 40.8 | 0.97 | 680 kbps |
+| **ReluKAN (Ours)** | **0.36** | **42.1** | **0.98** | **450 kbps** |
 
 ---
 
